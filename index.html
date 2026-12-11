@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamila Borazo · Lash & Brow · Everett, MA</title>
+<meta name="description" content="Lash extensions, brows and beauty courses with Kamila Borazo in Everett, MA. Fox Effect, Brazilian Volume, Volume Power, California Effect, microblading and lash courses for beginners.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Kamila Borazo · Lash & Brow">
+<meta property="og:description" content="Lash extensions, brows and courses in Everett, MA.">
+<meta property="og:image" content="img/kamila-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d0a0b; --ink-2:#161112; --ink-3:#1f1819;
+  --rose:#d9a68f; --rose-2:#e8c3b1; --copper:#b9765d;
+  --cream:#f6eee9; --cream-2:#cfc2bb; --muted:#9a8b85; --line:rgba(217,166,143,.22);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* Faixa de prévia */
+.preview-bar{background:linear-gradient(90deg,var(--copper),var(--rose));color:var(--ink);font-size:12px;font-weight:600;text-align:center;padding:7px 14px;letter-spacing:.02em}
+
+/* Cabeçalho */
+header{position:sticky;top:0;z-index:20;background:rgba(13,10,11,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:var(--serif);font-weight:500;font-style:italic;font-size:26px;color:var(--rose-2);letter-spacing:.01em}
+.logo small{font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.nav-right{display:flex;align-items:center;gap:18px}
+.nav-links{display:none;gap:26px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream-2)}
+.nav-links a:hover{color:var(--rose-2)}
+.lang{display:flex;gap:6px}
+.lang button{width:34px;height:24px;border-radius:5px;border:1px solid transparent;background:none;padding:0;cursor:pointer;opacity:.45;overflow:hidden;transition:.2s}
+.lang button.on{opacity:1;border-color:var(--rose)}
+.lang svg{width:100%;height:100%;display:block}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:.01em;transition:.2s;cursor:pointer}
+.btn-rose{background:linear-gradient(135deg,var(--rose-2),var(--rose) 55%,var(--copper));color:var(--ink)}
+.btn-rose:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn-line{border:1px solid var(--rose);color:var(--rose-2)}
+.btn-line:hover{background:rgba(217,166,143,.1)}
+.btn svg{width:19px;height:19px}
+
+/* Hero */
+.hero{position:relative;min-height:calc(100svh - 96px);display:flex;align-items:flex-end;overflow:hidden}
+.hero-img{position:absolute;inset:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,10,11,.15) 0%,rgba(13,10,11,.35) 40%,rgba(13,10,11,.92) 78%,var(--ink) 100%)}
+.hero-text{position:relative;padding:0 22px 44px;width:100%;max-width:1120px;margin:0 auto}
+.eyebrow{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,12vw,88px);line-height:.95;margin:14px 0 16px}
+.hero h1 em{color:var(--rose-2)}
+.hero p{color:var(--cream-2);font-size:16.5px;max-width:480px;margin-bottom:26px}
+.hero-ctas{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.hero-meta{display:flex;gap:18px;margin-top:26px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+.hero-meta span{display:flex;align-items:center;gap:7px}
+.hero-meta i{width:6px;height:6px;border-radius:50%;background:var(--rose);display:inline-block}
+
+/* Seções */
+section{padding:76px 0}
+.sec-head{margin-bottom:34px}
+.sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(36px,9vw,56px);line-height:1.02;margin-top:10px}
+.sec-head h2 em{color:var(--rose-2)}
+.sec-head p{color:var(--cream-2);margin-top:12px;max-width:560px}
+
+/* Duas portas */
+.doors{display:grid;gap:14px;margin-top:-8px}
+.door{background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:10px}
+.door .tag{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.door h3{font-family:var(--serif);font-size:30px;font-weight:500;line-height:1.1}
+.door p{color:var(--cream-2);font-size:15px}
+.door a{margin-top:8px;color:var(--rose-2);font-weight:600;font-size:14px;display:inline-flex;gap:8px;align-items:center}
+
+/* Serviços */
+.svc-group{margin-bottom:34px}
+.svc-group h3{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:600}
+.svc-list{border-top:1px solid var(--line)}
+.svc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 2px;border-bottom:1px solid var(--line)}
+.svc b{font-family:var(--serif);font-size:25px;font-weight:500}
+.svc span{color:var(--muted);font-size:13.5px;text-align:right}
+.note{color:var(--muted);font-size:14px;margin-top:6px}
+
+/* Galeria */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery figure{border-radius:16px;overflow:hidden;background:var(--ink-3);aspect-ratio:4/5}
+.gallery figure:first-child{grid-column:span 2;aspect-ratio:16/11}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.04)}
+.ig-link{display:inline-flex;margin-top:20px;color:var(--rose-2);font-weight:600;gap:8px;align-items:center;font-size:14px}
+
+/* Cursos */
+.courses{background:linear-gradient(180deg,var(--ink) 0%,#1a1213 100%)}
+.course-card{background:var(--ink-2);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-bottom:16px}
+.course-card .ph{aspect-ratio:4/3;overflow:hidden}
+.course-card .ph img{width:100%;height:100%;object-fit:cover}
+.course-card .bd{padding:24px}
+.course-card .tag{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.course-card h3{font-family:var(--serif);font-size:32px;font-weight:500;line-height:1.1;margin:8px 0 10px}
+.course-card p{color:var(--cream-2);font-size:15px}
+.ticks{list-style:none;margin:16px 0 20px;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;font-size:15px;color:var(--cream)}
+.ticks li:before{content:"";flex:0 0 18px;height:18px;margin-top:3px;border-radius:50%;background:radial-gradient(circle,var(--rose) 0 4px,transparent 5px),rgba(217,166,143,.15)}
+
+/* Sobre */
+.about{display:grid;gap:30px;align-items:center}
+.about-ph{border-radius:26px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.about-ph img{width:100%;height:100%;object-fit:cover}
+.about-ph .sig{position:absolute;left:18px;bottom:16px;font-family:var(--serif);font-style:italic;font-size:34px;color:var(--cream);text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.about-txt p{color:var(--cream-2);margin-bottom:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.fact{border:1px solid var(--line);border-radius:16px;padding:16px}
+.fact b{display:block;font-family:var(--serif);font-size:30px;font-weight:500;color:var(--rose-2);line-height:1}
+.fact span{font-size:13px;color:var(--muted)}
+
+/* Local */
+.where{text-align:center}
+.where .pin{font-family:var(--serif);font-size:clamp(40px,11vw,64px);font-weight:500;line-height:1}
+.where p{color:var(--cream-2);margin:12px auto 26px;max-width:460px}
+.where .hero-ctas{margin:0 auto}
+
+footer{border-top:1px solid var(--line);padding:34px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+footer .logo{align-items:center;margin-bottom:16px}
+footer .soc{display:flex;justify-content:center;gap:12px;margin-bottom:18px}
+footer .soc a{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--rose-2)}
+footer .soc svg{width:20px;height:20px}
+
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(min-width:760px){
+  .nav-links{display:flex}
+  .hero-ctas{flex-direction:row}
+  .doors{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .gallery figure:first-child{grid-column:span 1;grid-row:span 2;aspect-ratio:auto}
+  .courses-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .course-card{margin:0}
+  .about{grid-template-columns:1fr 1.1fr;gap:56px}
+  .hero{align-items:center}
+  .hero-img img{object-position:50% 25%}
+  .hero-img:after{background:linear-gradient(90deg,rgba(13,10,11,.95) 0%,rgba(13,10,11,.7) 45%,rgba(13,10,11,.2) 100%)}
+  .hero-text{padding-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="preview-bar" data-i18n="bar">Temporary site for preview purposes · Developed by Victor Orrico</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Kamila Borazo"><b>Kamila Borazo</b><small>Lash &amp; Brow</small></a>
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="#services" data-i18n="nav1">Services</a>
+        <a href="#courses" data-i18n="nav2">Courses</a>
+        <a href="#about" data-i18n="nav3">About</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-label="English" class="on"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#b22234"/><g fill="#fff"><rect y="1.54" width="30" height="1.54"/><rect y="4.62" width="30" height="1.54"/><rect y="7.7" width="30" height="1.54"/><rect y="10.78" width="30" height="1.54"/><rect y="13.86" width="30" height="1.54"/><rect y="16.94" width="30" height="1.54"/></g><rect width="13" height="10.78" fill="#3c3b6e"/></svg></button>
+        <button type="button" data-lang="pt" aria-label="Português"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#009c3b"/><path d="M15 2.5 27 10 15 17.5 3 10z" fill="#ffdf00"/><circle cx="15" cy="10" r="4.3" fill="#002776"/></svg></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" style="padding:0">
+  <div class="hero-img"><img src="img/kamila-hero.webp" alt="Kamila Borazo" fetchpriority="high"></div>
+  <div class="hero-text reveal">
+    <div class="eyebrow" data-i18n="h_eyebrow">Lash &amp; Brow Artist · Instructor</div>
+    <h1 data-i18n-html="h_title">Get inspired,<br>learn and <em>shine.</em></h1>
+    <p data-i18n="h_text">Custom lash extensions, brow design and hands-on courses for women who want to build their own beauty business. Everett, MA.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-rose js-wa" data-wa="book" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span data-i18n="cta_book">Book an appointment</span></a>
+      <a class="btn btn-line" href="#courses" data-i18n="cta_courses">See the courses</a>
+    </div>
+    <div class="hero-meta">
+      <span><i></i><span data-i18n="m1">5+ years in beauty</span></span>
+      <span><i></i><span data-i18n="m2">Everett · Boston area</span></span>
+      <span><i></i><span data-i18n="m3">English &amp; Português</span></span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:44px">
+  <div class="wrap doors">
+    <div class="door reveal">
+      <span class="tag" data-i18n="d1_tag">For clients</span>
+      <h3 data-i18n="d1_t">Lashes &amp; brows done with care</h3>
+      <p data-i18n="d1_p">Fox Effect, Brazilian Volume, Volume Power, California Effect, brow design and microblading.</p>
+      <a href="#services" data-i18n="d1_a">View services →</a>
+    </div>
+    <div class="door reveal">
+      <span class="tag" data-i18n="d2_tag">For students</span>
+      <h3 data-i18n="d2_t">Learn the craft and start your business</h3>
+      <p data-i18n="d2_p">Lash and brow courses and one-on-one mentoring with lots of hands-on practice.</p>
+      <a href="#courses" data-i18n="d2_a">View courses →</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow" data-i18n="s_eyebrow">Services</div>
+      <h2 data-i18n-html="s_title">A look that is <em>yours</em></h2>
+      <p data-i18n="s_text">Every set is designed for your eyes and your style.</p>
+    </div>
+    <div class="svc-group reveal">
+      <h3 data-i18n="s_g1">Lash extensions</h3>
+      <div class="svc-list">
+        <div class="svc"><b>Fox Effect</b><span data-i18n="s_fox">Lifted, elongated look</span></div>
+        <div class="svc"><b data-i18n="s_vb">Brazilian Volume</b><span data-i18n="s_vb2">Full and light</span></div>
+        <div class="svc"><b>Volume Power</b><span data-i18n="s_vp">Maximum density</span></div>
+        <div class="svc"><b data-i18n="s_ca">California Effect</b><span data-i18n="s_ca2">Soft and textured</span></div>
+      </div>
+    </div>
+    <div class="svc-group reveal">
+      <h3 data-i18n="s_g2">Brows</h3>
+      <div class="svc-list">
+        <div class="svc"><b data-i18n="s_bd">Brow design</b><span data-i18n="s_bd2">Shaped for your face</span></div>
+        <div class="svc"><b data-i18n="s_hn">Henna brows</b><span data-i18n="s_hn2">Color and definition</span></div>
+        <div class="svc"><b data-i18n="s_lm">Brow lamination</b><span data-i18n="s_lm2">Brushed-up, fuller look</span></div>
+        <div class="svc"><b>Microblading</b><span data-i18n="s_mb">Semi-permanent strokes</span></div>
+      </div>
+    </div>
+    <p class="note reveal" data-i18n="s_note">Prices and availability on WhatsApp.</p>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow" data-i18n="g_eyebrow">Portfolio</div>
+      <h2 data-i18n-html="g_title">Real results, <em>real clients</em></h2>
+    </div>
+    <div class="gallery">
+      <figure class="reveal"><img src="img/olhar-1.webp" alt="Lash extension result" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/olhar-2.webp" alt="Lash extension close-up" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/sobrancelha-1.webp" alt="Brow and lash result" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/olhar-3.webp" alt="Lash extension detail" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/sobrancelha-2.webp" alt="Brow result" loading="lazy"></figure>
+    </div>
+    <a class="ig-link reveal" href="https://www.instagram.com/kahborazolash/" target="_blank" rel="noopener" data-i18n="g_more">More work on Instagram @kahborazolash →</a>
+  </div>
+</section>
+
+<section id="courses" class="courses">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow" data-i18n="c_eyebrow">Courses &amp; Mentoring</div>
+      <h2 data-i18n-html="c_title">Teaching women to <em>build a career</em> in beauty</h2>
+      <p data-i18n="c_text">Lash and brow courses for women who want to start their own business.</p>
+    </div>
+    <div class="courses-grid">
+      <article class="course-card reveal">
+        <div class="ph"><img src="img/curso-kit.webp" alt="Course kit, workbook and certificate" loading="lazy"></div>
+        <div class="bd">
+          <span class="tag" data-i18n="c1_tag">Beginners</span>
+          <h3 data-i18n="c1_t">Lash Extension Course</h3>
+          <p data-i18n="c1_p">Two intense days of learning and practice, so you leave ready to work.</p>
+          <ul class="ticks">
+            <li data-i18n="c1_l1">Theory and hands-on practice</li>
+            <li data-i18n="c1_l2">Course kit and workbook</li>
+            <li data-i18n="c1_l3">Certificate</li>
+          </ul>
+          <a class="btn btn-rose js-wa" data-wa="course" href="#" data-i18n="c1_cta">Join the next class</a>
+        </div>
+      </article>
+      <article class="course-card reveal">
+        <div class="ph"><img src="img/curso-alunas.webp" alt="Students with their certificates" loading="lazy"></div>
+        <div class="bd">
+          <span class="tag" data-i18n="c2_tag">For lash artists</span>
+          <h3 data-i18n="c2_t">Mentoring</h3>
+          <p data-i18n="c2_p">Learn how to make an extension last beautiful for much longer.</p>
+          <ul class="ticks">
+            <li data-i18n="c2_l1">Retention</li>
+            <li data-i18n="c2_l2">Aftercare and correct cleaning</li>
+            <li data-i18n="c2_l3">Brow courses too</li>
+          </ul>
+          <a class="btn btn-line js-wa" data-wa="mentor" href="#" data-i18n="c2_cta">Ask about mentoring</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="about-ph reveal"><img src="img/kamila-sobre.webp" alt="Kamila Borazo" loading="lazy"><span class="sig">Kamila</span></div>
+    <div class="about-txt reveal">
+      <div class="eyebrow" data-i18n="a_eyebrow">About me</div>
+      <div class="sec-head" style="margin-bottom:18px"><h2 data-i18n-html="a_title">Hi, I'm <em>Kamila Borazo</em></h2></div>
+      <p data-i18n="a_p1">I've worked in beauty for more than five years, creating lash and brow looks that bring out each client's natural beauty.</p>
+      <p data-i18n="a_p2">Teaching became a new passion I found through my profession. Today I also help women learn the craft and start their own business.</p>
+      <p data-i18n="a_p3">Wife, mom of two boys and a woman of faith. Determined, optimistic, and I go after what I want.</p>
+      <div class="facts">
+        <div class="fact"><b>5+</b><span data-i18n="f1">years in beauty</span></div>
+        <div class="fact"><b>2</b><span data-i18n="f2">audiences: clients &amp; students</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="where">
+  <div class="wrap reveal">
+    <div class="eyebrow" data-i18n="w_eyebrow">Where</div>
+    <div class="pin">Everett, MA</div>
+    <p data-i18n="w_text">Serving Everett, Boston and the surrounding area. Message me on WhatsApp to book.</p>
+    <div class="hero-ctas" style="justify-content:center">
+      <a class="btn btn-rose js-wa" data-wa="book" href="#" data-i18n="cta_book2">Book on WhatsApp</a>
+      <a class="btn btn-line js-wa" data-wa="course" href="#" data-i18n="cta_course2">I want to take a course</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo"><b>Kamila Borazo</b><small>Lash &amp; Brow · Everett, MA</small></div>
+    <div class="soc">
+      <a href="https://www.instagram.com/kahborazolash/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a class="js-wa" data-wa="hello" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+    </div>
+    <div>© 2026 Kamila Borazo · <a href="links/" data-i18n="ft_links">Links</a></div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" data-wa="hello" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+const WA='18572610301';
+const MSG={
+  en:{book:"Hi Kamila! I'd like to book an appointment.",course:"Hi Kamila! I'd like to know more about the lash course.",mentor:"Hi Kamila! I'd like to know more about the mentoring.",hello:"Hi Kamila!"},
+  pt:{book:"Oi, Kamila! Gostaria de agendar um horário.",course:"Oi, Kamila! Quero saber mais sobre o curso de cílios.",mentor:"Oi, Kamila! Quero saber mais sobre a mentoria.",hello:"Oi, Kamila!"}
+};
+const T={
+ en:{},
+ pt:{
+  bar:"Site provisório para apresentação prévia · Desenvolvido por Victor Orrico",
+  nav1:"Serviços",nav2:"Cursos",nav3:"Sobre",
+  h_eyebrow:"Lash & Brow Artist · Instrutora",
+  h_title:"Inspire-se,<br>aprenda e <em>brilhe.</em>",
+  h_text:"Extensão de cílios personalizada, design de sobrancelhas e cursos com muita prática para mulheres que querem empreender na beleza. Everett, MA.",
+  cta_book:"Agendar horário",cta_courses:"Conhecer os cursos",
+  m1:"+5 anos na beleza",m2:"Everett · região de Boston",m3:"Português & English",
+  d1_tag:"Para clientes",d1_t:"Cílios e sobrancelhas feitos com cuidado",d1_p:"Efeito Fox, Volume Brasileiro, Volume Power, Efeito California, design de sobrancelhas e microblading.",d1_a:"Ver serviços →",
+  d2_tag:"Para alunas",d2_t:"Aprenda a profissão e comece o seu negócio",d2_p:"Cursos de cílios e sobrancelhas e mentoria, com muita prática.",d2_a:"Ver cursos →",
+  s_eyebrow:"Serviços",s_title:"Um olhar que é <em>seu</em>",s_text:"Cada aplicação é pensada para os seus olhos e o seu estilo.",
+  s_g1:"Extensão de cílios",s_fox:"Olhar alongado e marcante",s_vb:"Volume Brasileiro",s_vb2:"Cheio e leve",s_vp:"Densidade máxima",s_ca:"Efeito California",s_ca2:"Suave e texturizado",
+  s_g2:"Sobrancelhas",s_bd:"Design de sobrancelhas",s_bd2:"Pensado para o seu rosto",s_hn:"Henna",s_hn2:"Cor e definição",s_lm:"Laminação",s_lm2:"Fios alinhados e mais cheios",s_mb:"Fios semipermanentes",
+  s_note:"Valores e horários pelo WhatsApp.",
+  g_eyebrow:"Trabalhos",g_title:"Resultados reais, <em>clientes reais</em>",g_more:"Mais trabalhos no Instagram @kahborazolash →",
+  c_eyebrow:"Cursos & Mentoria",c_title:"Ensinando mulheres a <em>construir uma carreira</em> na beleza",c_text:"Cursos de cílios e sobrancelhas para mulheres que querem empreender.",
+  c1_tag:"Iniciantes",c1_t:"Curso de Extensão de Cílios",c1_p:"Dois dias intensos de aprendizado e prática, para você sair preparada para atender.",c1_l1:"Teoria e muita prática",c1_l2:"Kit do curso e apostila",c1_l3:"Certificado",c1_cta:"Garantir minha vaga",
+  c2_tag:"Para lash designers",c2_t:"Mentoria",c2_p:"Aprenda a fazer a extensão durar bonita por muito mais tempo.",c2_l1:"Retenção",c2_l2:"Cuidados e limpeza correta",c2_l3:"Também cursos de sobrancelhas",c2_cta:"Saber mais sobre a mentoria",
+  a_eyebrow:"Sobre mim",a_title:"Oi, eu sou a <em>Kamila Borazo</em>",
+  a_p1:"Atuo na área da beleza há mais de cinco anos, criando olhares e sobrancelhas que realçam a beleza natural de cada cliente.",
+  a_p2:"Ensinar foi uma nova paixão que descobri com a minha profissão. Hoje também ajudo mulheres a aprender o ofício e começar o próprio negócio.",
+  a_p3:"Casada, mãe de dois meninos e uma mulher de fé. Determinada, otimista, sei o que quero e vou atrás.",
+  f1:"anos na beleza",f2:"públicos: clientes e alunas",
+  w_eyebrow:"Onde",w_text:"Atendo em Everett, Boston e região. Me chame no WhatsApp para agendar.",cta_book2:"Agendar pelo WhatsApp",cta_course2:"Quero fazer um curso",
+  ft_links:"Links"
+ }
+};
+// guarda o inglês original
+document.querySelectorAll('[data-i18n]').forEach(e=>T.en[e.dataset.i18n]=e.textContent);
+document.querySelectorAll('[data-i18n-html]').forEach(e=>T.en[e.dataset.i18nHtml]=e.innerHTML);
+let lang='en';
+function setLang(l){
+  lang=l; document.documentElement.lang=l==='pt'?'pt-BR':'en';
+  document.querySelectorAll('[data-i18n]').forEach(e=>{const v=T[l][e.dataset.i18n]; if(v!=null) e.textContent=v;});
+  document.querySelectorAll('[data-i18n-html]').forEach(e=>{const v=T[l][e.dataset.i18nHtml]; if(v!=null) e.innerHTML=v;});
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+  document.querySelectorAll('.js-wa').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(MSG[l][a.dataset.wa]); a.target='_blank'; a.rel='noopener';});
+  try{localStorage.setItem('kb_lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let start='en'; try{start=localStorage.getItem('kb_lang')||((navigator.language||'').toLowerCase().startsWith('pt')?'pt':'en')}catch(e){}
+setLang(start);
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
