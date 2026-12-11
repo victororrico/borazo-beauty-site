@@ -125,7 +125,8 @@ section{padding:76px 0}
 .about-ph img{width:100%;height:100%;object-fit:cover}
 .about-ph .sig{position:absolute;left:18px;bottom:16px;font-family:var(--serif);font-style:italic;font-size:34px;color:var(--cream);text-shadow:0 2px 18px rgba(0,0,0,.6)}
 .about-txt p{color:var(--cream-2);margin-bottom:14px}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.facts{display:inline-grid;margin-top:22px}
+.fact{min-width:180px}
 .fact{border:1px solid var(--line);border-radius:16px;padding:16px}
 .fact b{display:block;font-family:var(--serif);font-size:30px;font-weight:500;color:var(--rose-2);line-height:1}
 .fact span{font-size:13px;color:var(--muted)}
@@ -350,7 +351,6 @@ body.intro-on{overflow:hidden}
       <p data-i18n="a_p3">Wife, mom of two boys and a woman of faith. Determined, optimistic, and I go after what I want.</p>
       <div class="facts">
         <div class="fact"><b>5+</b><span data-i18n="f1">years in beauty</span></div>
-        <div class="fact"><b>2</b><span data-i18n="f2">audiences: clients &amp; students</span></div>
       </div>
     </div>
   </div>
@@ -413,7 +413,7 @@ const T={
   a_p1:"Atuo na área da beleza há mais de cinco anos, criando olhares e sobrancelhas que realçam a beleza natural de cada cliente.",
   a_p2:"Ensinar foi uma nova paixão que descobri com a minha profissão. Hoje também ajudo mulheres a aprender o ofício e começar o próprio negócio.",
   a_p3:"Casada, mãe de dois meninos e uma mulher de fé. Determinada, otimista, sei o que quero e vou atrás.",
-  f1:"anos na beleza",f2:"públicos: clientes e alunas",
+  f1:"anos na beleza",
   w_eyebrow:"Onde",w_text:"Atendo em Everett, Boston e região. Me chame no WhatsApp para agendar.",cta_book2:"Agendar pelo WhatsApp",cta_course2:"Quero fazer um curso",
   ft_links:"Links"
  }
